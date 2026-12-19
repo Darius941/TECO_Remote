@@ -1,5 +1,7 @@
 # TECO — Portable Arduino Universal IR Remote & Multi-Tool
 
+**Date Finished:** March 2023
+
 <p align="center">
   <img src="docs/images/build/08_device_home_screen.jpg" alt="TECO assembled device showing the OLED home screen" width="420">
 </p>
