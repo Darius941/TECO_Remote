@@ -1,0 +1,13 @@
+# Excluded local presentation & competition files
+Prezentare/
+Regulament*.pdf
+*.mp4
+*.pptx
+
+# OS / editor artifacts
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.vscode/
+/build/
